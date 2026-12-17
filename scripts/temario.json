@@ -1,0 +1,50 @@
+{
+  "curso": {
+    "nombre": "Introducción a la Mecánica Cuántica (PRUEBA)",
+    "codigo": "MQ-PRUEBA"
+  },
+  "modulos": [
+    {
+      "nombre": "Módulo 1: Fundamentos",
+      "elementos": [
+        {
+          "tipo": "pagina",
+          "titulo": "Por qué necesitamos la mecánica cuántica",
+          "contenido": "<h2>Del mundo clásico al cuántico</h2><p>La física clásica falla al describir la radiación del cuerpo negro, el efecto fotoeléctrico y los espectros atómicos.</p><p>La energía de un fotón es \\( E = h\\nu \\).</p>"
+        },
+        {
+          "tipo": "tarea",
+          "titulo": "Tarea 1: Energía de un fotón",
+          "descripcion": "<p>Calcula la energía de un fotón de longitud de onda \\( \\lambda = 500\\,\\text{nm} \\) usando \\( E = \\dfrac{hc}{\\lambda} \\). Explica tu procedimiento.</p>",
+          "puntos": 10
+        }
+      ]
+    },
+    {
+      "nombre": "Módulo 2: El formalismo",
+      "elementos": [
+        {
+          "tipo": "pagina",
+          "titulo": "La ecuación de Schrödinger",
+          "contenido": "<h2>Evolución temporal</h2><p>La ecuación de Schrödinger dependiente del tiempo es \\( i\\hbar \\dfrac{\\partial}{\\partial t}\\Psi = \\hat{H}\\Psi \\).</p>"
+        },
+        {
+          "tipo": "tarea",
+          "titulo": "Tarea 2: Estados estacionarios",
+          "descripcion": "<p>Parte de \\( \\hat{H}\\psi = E\\psi \\) y explica con tus palabras qué representa \\( E \\) y por qué se dice que \\( \\psi \\) es un estado estacionario.</p>",
+          "puntos": 10
+        }
+      ]
+    },
+    {
+      "nombre": "Módulo 3: Aplicaciones",
+      "elementos": [
+        {
+          "tipo": "pagina",
+          "titulo": "Del átomo al qubit",
+          "contenido": "<h2>Sistemas de dos niveles</h2><p>Un qubit se describe con \\( |\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle \\), con \\( |\\alpha|^2 + |\\beta|^2 = 1 \\).</p>"
+        }
+      ]
+    }
+  ]
+}
